@@ -1,0 +1,17 @@
+COMO USAR
+
+1) Abra o arquivo script.js e troque a linha:
+   var LINK = "#";
+   pelo seu link, por exemplo:
+   var LINK = "https://seu-link-aqui.com";
+
+2) Para trocar o nome, edite index.html (procure por "bruiork").
+3) Para trocar as fotos, substitua os arquivos da pasta img/ mantendo os mesmos nomes.
+
+COMO HOSPEDAR (grátis e fácil)
+- Netlify: acesse app.netlify.com/drop e arraste a PASTA descompactada.
+- Cloudflare Pages: Workers e Pages > Create > Pages > Upload assets.
+- GitHub Pages: suba os arquivos em um repositório e ative Pages.
+- Hospedagem comum (Hostinger, Hostgator etc.): envie tudo para a pasta public_html.
+
+O arquivo index.html deve ficar na raiz (junto de style.css, script.js e da pasta img).
